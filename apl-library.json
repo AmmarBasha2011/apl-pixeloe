@@ -1,0 +1,20 @@
+{
+  "name": "pixeloe",
+  "package": "pixeloe",
+  "version": "1.0.0",
+  "title": "مكتبة pixeloe — مكتبة pixeloe للغة APL للغة APL",
+  "description": "مكتبة pixeloe للغة APL. كلمات عربية للغة APL تلف حزمة pixeloe.",
+  "entry": "pixeloe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pixeloe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pixeloe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pixeloe"
+}
