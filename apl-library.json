@@ -3,7 +3,7 @@
  "package": "pixeloe",
  "version": "1.0.0",
  "title": "مكتبة pixeloe للغة APL",
- "description": "مكتبة pixeloe للغة APL. كلمات عربية للغة APL تلف حزمة pixeloe.",
+ "description": "تحويل الصور إلى نمط البكسل بأسماء عربية: التحديد والتصغير والخلفيات.",
  "entry": "pixeloe_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
